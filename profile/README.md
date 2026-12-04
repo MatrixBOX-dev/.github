@@ -2,8 +2,6 @@
   <img src="top.jpg" alt="MatrixBOX" width="300">
 </h1>
 
-<h3 align="center">RETRO PIXELS MODERN TECH</h3>
-
 <p align="center">
   Open source customizable LED matrix display powered by an ESP32
   microcontroller. WiFi-connected and Python-programmable.
